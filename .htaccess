@@ -1,1 +1,6 @@
-
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(class|module|template)/ - [F]
+RewriteRule ^config\.php$|\.(sql|md)$ - [F]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [L]
