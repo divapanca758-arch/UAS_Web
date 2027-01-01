@@ -1,10 +1,9 @@
-# UAS_Web
 # Portal Artikel
 **Project UAS Pemrograman Web**
 
-# Diva Oktiana Panca Ramadani
-# 312510313
-# I253C
+**Diva Oktiana Panca Ramadani**
+**312510313**
+**I253C**
 
 ## 1. Deskripsi
 Portal Artikel adalah aplikasi web sederhana untuk mengelola dan membaca artikel. Aplikasi dibangun dengan PHP berorientasi objek, struktur modular, routing melalui `.htaccess`, Tailwind CSS, dan MySQL.
